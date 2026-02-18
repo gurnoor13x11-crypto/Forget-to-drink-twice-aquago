@@ -1,0 +1,124 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AquaGo – Fun Water Bottle Website</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #4facfe, #00f2fe);
+      color: #fff;
+    }
+    header {
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.2rem;
+    }
+    header p {
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+    .container {
+      padding: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.15);
+      border-radius: 15px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    }
+    .card h2 {
+      margin-top: 0;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 20px;
+      border-radius: 25px;
+      background: #fff;
+      color: #0077b6;
+      font-weight: bold;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+    }
+    .map {
+      width: 100%;
+      height: 300px;
+      background: #e0f7fa;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #0077b6;
+      font-weight: bold;
+    }
+    .game-area {
+      text-align: center;
+    }
+    .score {
+      font-size: 1.5rem;
+      margin: 10px 0;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: rgba(0, 0, 0, 0.2);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>AquaGo 💧</h1>
+    <p>Buy water smartly, stay hydrated, and have a little fun!</p>
+  </header>  <div class="container">
+    <div class="card">
+      <h2>🚗 Water on the Go (Map Mode)</h2>
+      <p>Driving and need water? Our map helps you find nearby water bottle shops and bulk suppliers.</p>
+      <div class="map">
+        Map Placeholder<br />
+        (Google Maps / OpenStreetMap integration)
+      </div>
+    </div><div class="card">
+  <h2>🎮 Fun Hydration Game</h2>
+  <p>Tap the button every time you drink water. Stay hydrated and earn points!</p>
+  <div class="game-area">
+    <div class="score">Score: <span id="score">0</span></div>
+    <button class="btn" onclick="drinkWater()">I Drank Water 💦</button>
+  </div>
+</div>
+
+<div class="card">
+  <h2>😅 Little Embarrassing, But Helpful</h2>
+  <p>Forgot to drink water again? Don’t worry — AquaGo will gently remind you. Yes, it’s a bit embarrassing… but dehydration is worse 😄</p>
+  <button class="btn" onclick="remindMe()">Remind Me</button>
+</div>
+
+  </div>  <footer>
+    © 2026 AquaGo | Made with 💙 for healthy hydration
+  </footer>  <script>
+    let score = 0;
+
+    function drinkWater() {
+      score++;
+      document.getElementById('score').innerText = score;
+      alert('Good job! You just helped your body 💧');
+    }
+
+    function remindMe() {
+      alert('Hey! Go drink some water right now 😅💦');
+    }
+  </script></body>
+</html>
